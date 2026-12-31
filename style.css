@@ -325,3 +325,12 @@ nav .btn {
 
 .menu-toggle{display:none;background:#610a4d;color:white;border:0;border-radius:8px;padding:10px 14px;font-weight:bold;cursor:pointer}
 @media(max-width:650px){.nav{position:relative}.menu-toggle{display:block;margin-left:auto;white-space:nowrap}#mobileNav{display:none;position:absolute;top:100%;right:0;left:0;flex-direction:column;align-items:stretch;background:white;box-shadow:0 15px 25px #35112d30;padding:12px;z-index:30}#mobileNav.open{display:flex}#mobileNav a,#mobileNav a:not(.btn){display:block;text-align:center;padding:12px}.brand strong,.brand small{white-space:normal}}
+
+/* Three matching floating buttons: WhatsApp, Call, Back to Top */
+.floating{bottom:18px;right:18px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.floating .floatbtn{width:46px;height:46px;min-width:46px;min-height:46px;padding:0;flex:0 0 46px;box-sizing:border-box;overflow:hidden;text-decoration:none;transition:transform .25s ease}
+.floating .floatbtn:hover{transform:scale(1.07)}
+.floating .floatbtn svg{width:26px;height:26px}
+.floating .nr-call-button{background:#05bf25}
+.floating .nr-call-button img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.floating .topbtn{background:#1457a8}
