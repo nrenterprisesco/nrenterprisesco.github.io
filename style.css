@@ -332,5 +332,5 @@ nav .btn {
 .floating .floatbtn:hover{transform:scale(1.07)}
 .floating .floatbtn svg{width:26px;height:26px}
 .floating .nr-call-button{background:#05bf25}
-.floating .nr-call-button img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+.floating .nr-call-button img{display:block;width:75%;height:75%;object-fit:contain;border-radius:50%}
 .floating .topbtn{background:#1457a8}
