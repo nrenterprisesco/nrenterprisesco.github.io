@@ -331,6 +331,15 @@ nav .btn {
 .floating .floatbtn{width:46px;height:46px;min-width:46px;min-height:46px;padding:0;flex:0 0 46px;box-sizing:border-box;overflow:hidden;text-decoration:none;transition:transform .25s ease}
 .floating .floatbtn:hover{transform:scale(1.07)}
 .floating .floatbtn svg{width:26px;height:26px}
-.floating .nr-call-button{background:#05bf25}
-.floating .nr-call-button img{display:block;width:75%;height:75%;object-fit:contain;border-radius:50%}
+.floating .nr-call-button{
+    background:#218c55;
+}
+
+.floating .nr-call-button img{
+    display:block;
+    width:20px;
+    height:20px;
+    object-fit:contain;
+    border-radius:50%;
+}
 .floating .topbtn{background:#1457a8}
