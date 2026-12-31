@@ -337,8 +337,8 @@ nav .btn {
 
 .floating .nr-call-button img{
     display:block;
-    width:50px;
-    height:50px;
+    width:26px;
+    height:26px;
     object-fit:contain;
     border-radius:50%;
 }
