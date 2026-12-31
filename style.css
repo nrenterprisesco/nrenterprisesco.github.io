@@ -340,6 +340,6 @@ nav .btn {
     width:26px;
     height:26px;
     object-fit:contain;
-    border-radius:50%;
+    border-radius:75%;
 }
 .floating .topbtn{background:#1457a8}
